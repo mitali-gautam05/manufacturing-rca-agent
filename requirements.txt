@@ -1,0 +1,14 @@
+python-dotenv
+pydantic>=2
+fastapi
+uvicorn
+pandas
+ucimlrepo
+scikit-learn
+joblib
+psycopg2-binary
+qdrant-client
+pymupdf
+anthropic
+pytest
+ruff

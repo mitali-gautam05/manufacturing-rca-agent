@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Alert",
+  "description": "Anomaly detector se agent ko jaane wala event",
+  "type": "object",
+  "required": ["alert_id", "machine_id", "ts", "score", "features"],
+  "properties": {
+    "alert_id": { "type": "integer" },
+    "machine_id": { "type": "string", "pattern": "^CNC-[0-9]{2}$" },
+    "ts": { "type": "string", "format": "date-time" },
+    "score": { "type": "number", "description": "Anomaly score, kam = zyada anomalous" },
+    "features": {
+      "type": "object",
+      "properties": {
+        "air_temp": { "type": "number" },
+        "process_temp": { "type": "number" },
+        "rpm": { "type": "number" },
+        "torque": { "type": "number" },
+        "tool_wear": { "type": "number" }
+      }
+    }
+  }
+}
