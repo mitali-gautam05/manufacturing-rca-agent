@@ -1,0 +1,22 @@
+case_id: GT-018
+machine_ids:
+- CNC-07
+failure_mode: HDF
+dataset_row: 4328
+sensor_signature:
+  air_temp: 301.6
+  process_temp: 310.1
+  rpm: 1326.0
+  torque: 48.2
+  tool_wear: 77.0
+root_cause: Coolant pump impeller ghis gaya, heat dissipate nahi hui.
+affected_part: Coolant pump impeller (CP-1102)
+supplier: Apex Fluid Systems
+needs_new_part: true
+correct_fix:
+- Power off + lockout
+- Coolant drain
+- Impeller replace
+- Flow test
+difficulty: easy
+distractor: Ambient temperature zyada hai

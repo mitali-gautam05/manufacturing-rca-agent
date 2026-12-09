@@ -12,3 +12,4 @@ pymupdf
 anthropic
 pytest
 ruff
+pyyaml
