@@ -2,21 +2,21 @@ case_id: GT-029
 machine_ids:
 - CNC-04
 failure_mode: PWF
-dataset_row: 50
+dataset_row: 1391
 sensor_signature:
   air_temp: 298.9
-  process_temp: 309.1
-  rpm: 2861.0
-  torque: 4.6
-  tool_wear: 143.0
-root_cause: Spindle drive ko unstable supply mil rahi hai.
+  process_temp: 310.2
+  rpm: 2737.0
+  torque: 8.8
+  tool_wear: 142.0
+root_cause: Spindle drive is receiving an unstable power supply.
 affected_part: Spindle drive (SD-3305)
 supplier: Voltra Drives
 needs_new_part: true
 correct_fix:
-- Power off + lockout
-- Supply voltage check
-- Drive replace
-- Load test
+- Power off and lock out
+- Check supply voltage
+- Replace drive
+- Run load test
 difficulty: easy
 distractor: Controller software bug

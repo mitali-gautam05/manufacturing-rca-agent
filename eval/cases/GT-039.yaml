@@ -2,19 +2,19 @@ case_id: GT-039
 machine_ids:
 - CNC-01
 failure_mode: OSF
-dataset_row: 9667
+dataset_row: 4024
 sensor_signature:
-  air_temp: 299.2
-  process_temp: 310.3
-  rpm: 1352.0
-  torque: 48.9
-  tool_wear: 238.0
-root_cause: Heavy job mein tool wear x torque limit se upar gaya.
+  air_temp: 302.1
+  process_temp: 311.0
+  rpm: 1351.0
+  torque: 60.3
+  tool_wear: 207.0
+root_cause: Heavy job pushed tool wear x torque above the overstrain limit.
 affected_part: null
 supplier: null
 needs_new_part: false
 correct_fix:
-- Job parameters kam karo
-- Tool timely badlo
+- Reduce job parameters
+- Change tool on schedule
 difficulty: ambiguous
-distractor: Spindle bearing kharab hai
+distractor: Spindle bearing is faulty

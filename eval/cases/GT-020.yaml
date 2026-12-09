@@ -2,21 +2,21 @@ case_id: GT-020
 machine_ids:
 - CNC-08
 failure_mode: HDF
-dataset_row: 4480
+dataset_row: 4251
 sensor_signature:
-  air_temp: 302.7
-  process_temp: 310.4
-  rpm: 1305.0
-  torque: 55.2
-  tool_wear: 20.0
-root_cause: Coolant pump impeller ghis gaya, heat dissipate nahi hui.
+  air_temp: 302.5
+  process_temp: 310.9
+  rpm: 1356.0
+  torque: 55.5
+  tool_wear: 101.0
+root_cause: Coolant pump impeller worn down, so heat was not dissipated.
 affected_part: Coolant pump impeller (CP-1102)
 supplier: Apex Fluid Systems
 needs_new_part: true
 correct_fix:
-- Power off + lockout
-- Coolant drain
-- Impeller replace
-- Flow test
+- Power off and lock out
+- Drain coolant
+- Replace impeller
+- Run flow test
 difficulty: easy
-distractor: Ambient temperature zyada hai
+distractor: Ambient temperature is too high

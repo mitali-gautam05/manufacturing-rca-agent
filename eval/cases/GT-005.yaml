@@ -2,21 +2,21 @@ case_id: GT-005
 machine_ids:
 - CNC-02
 failure_mode: TWF
-dataset_row: 7849
+dataset_row: 1763
 sensor_signature:
-  air_temp: 300.3
-  process_temp: 311.7
-  rpm: 1374.0
-  torque: 47.9
-  tool_wear: 222.0
-root_cause: Cutting insert jaldi ghis gaya (kharab batch).
+  air_temp: 298.2
+  process_temp: 307.6
+  rpm: 1511.0
+  torque: 31.0
+  tool_wear: 209.0
+root_cause: Cutting insert wore out early because of a defective lot.
 affected_part: Cutting insert (CI-2207)
 supplier: Kestrel Tooling
 needs_new_part: true
 correct_fix:
-- Power off + lockout
-- Insert replace
-- Batch quarantine
-- Test cut
+- Power off and lock out
+- Replace insert
+- Quarantine the lot
+- Run test cut
 difficulty: easy
-distractor: Operator ne galat feed rate set kiya
+distractor: Operator set the wrong feed rate
