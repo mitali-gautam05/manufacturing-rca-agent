@@ -15,38 +15,38 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 # Catalog: one entry per failure mode. Edit freely.
 CATALOG = {
-    "TWF": dict(
-        cause="Cutting insert wore out early because of a defective lot.",
-        part="Cutting insert (CI-2207)",
-        supplier="Kestrel Tooling",
-        needs_part=True,
-        fix=["Power off and lock out", "Replace insert", "Quarantine the lot", "Run test cut"],
-        distractor="Operator set the wrong feed rate",
-    ),
-    "HDF": dict(
-        cause="Coolant pump impeller worn down, so heat was not dissipated.",
-        part="Coolant pump impeller (CP-1102)",
-        supplier="Apex Fluid Systems",
-        needs_part=True,
-        fix=["Power off and lock out", "Drain coolant", "Replace impeller", "Run flow test"],
-        distractor="Ambient temperature is too high",
-    ),
-    "PWF": dict(
-        cause="Spindle drive is receiving an unstable power supply.",
-        part="Spindle drive (SD-3305)",
-        supplier="Voltra Drives",
-        needs_part=True,
-        fix=["Power off and lock out", "Check supply voltage", "Replace drive", "Run load test"],
-        distractor="Controller software bug",
-    ),
-    "OSF": dict(
-        cause="Heavy job pushed tool wear x torque above the overstrain limit.",
-        part=None,
-        supplier=None,
-        needs_part=False,
-        fix=["Reduce job parameters", "Change tool on schedule"],
-        distractor="Spindle bearing is faulty",
-    ),
+    "TWF": {
+        "cause": "Cutting insert wore out early because of a defective lot.",
+        "part": "Cutting insert (CI-2207)",
+        "supplier": "Kestrel Tooling",
+        "needs_part": True,
+        "fix": ["Power off and lock out", "Replace insert", "Quarantine the lot", "Run test cut"],
+        "distractor": "Operator set the wrong feed rate",
+    },
+    "HDF": {
+        "cause": "Coolant pump impeller worn down, so heat was not dissipated.",
+        "part": "Coolant pump impeller (CP-1102)",
+        "supplier": "Apex Fluid Systems",
+        "needs_part": True,
+        "fix": ["Power off and lock out", "Drain coolant", "Replace impeller", "Run flow test"],
+        "distractor": "Ambient temperature is too high",
+    },
+    "PWF": {
+        "cause": "Spindle drive is receiving an unstable power supply.",
+        "part": "Spindle drive (SD-3305)",
+        "supplier": "Voltra Drives",
+        "needs_part": True,
+        "fix": ["Power off and lock out", "Check supply voltage", "Replace drive", "Run load test"],
+        "distractor": "Controller software bug",
+    },
+    "OSF": {
+        "cause": "Heavy job pushed tool wear x torque above the overstrain limit.",
+        "part": None,
+        "supplier": None,
+        "needs_part": False,
+        "fix": ["Reduce job parameters", "Change tool on schedule"],
+        "distractor": "Spindle bearing is faulty",
+    },
 }
 
 N_PER_MODE = 12
