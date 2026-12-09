@@ -1,0 +1,25 @@
+# secrets
+.env
+*.pem
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# data aur models
+data/raw/*
+data/synthetic/*
+!data/raw/.gitkeep
+!data/synthetic/.gitkeep
+!data/README.md
+models/*.pkl
+*.pt
+
+# docker, os, editor
+volumes/
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
