@@ -19,4 +19,4 @@
 - (Document)-[:MENTIONS]->(Machine|Part|Failure)
 
 ## Rule
-Naam normalize hote hain: "CNC-07" == "CNC Machine 7" == "cnc7" -> Machine id "CNC-07".
+Names are normalized: "CNC-07" == "CNC Machine 7" == "cnc7" -> Machine id "CNC-07".

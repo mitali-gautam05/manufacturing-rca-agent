@@ -7,6 +7,7 @@ need more than one retrieval step:
 """
 import json
 import random
+import shutil
 from pathlib import Path
 
 import yaml
@@ -19,6 +20,16 @@ SYMPTOMS = {
     "PWF": "power draw went outside the normal range and the drive threw faults",
     "OSF": "torque spike combined with high tool wear, load alarm triggered",
 }
+
+if OUT.exists():
+    for child in OUT.iterdir():
+        if child.name == ".gitkeep":
+            continue
+        if child.is_dir():
+            shutil.rmtree(child)
+        else:
+            child.unlink()
+            
 manifest = {}
 
 
@@ -68,9 +79,9 @@ for c in cases:
     )
 
 # 2. Case-specific documents
-for c in cases:
+for i ,c in enumerate(cases):
     cid, m = c["case_id"], c["failure_mode"]
-    lot = "B-14" if c["difficulty"] == "multi-hop" else f"B-{random.randint(20, 90)}"
+    lot = f"B-{100 + i}" 
     part_line = (
         f"Part replaced: {c['affected_part']}, lot {lot}"
         if c["needs_new_part"]

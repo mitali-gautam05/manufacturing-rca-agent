@@ -13,3 +13,4 @@ anthropic
 pytest
 ruff
 pyyaml
+google-genai

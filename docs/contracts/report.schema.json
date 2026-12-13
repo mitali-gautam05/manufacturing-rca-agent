@@ -15,7 +15,7 @@
         "properties": {
           "claim": { "type": "string" },
           "source_type": { "enum": ["document", "graph", "sensor", "video"] },
-          "source_ref": { "type": "string", "description": "doc id + page, graph node id, ya video timestamp" }
+          "source_ref": { "type": "string", "description": "doc id + page, graph node id, or video timestamp" }
         }
       }
     },
