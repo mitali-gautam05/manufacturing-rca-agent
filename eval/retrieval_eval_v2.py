@@ -82,10 +82,12 @@ def build_questions():
             ))
         if c["difficulty"] == "multi-hop":
             other = wo_path(cid, c["machine_ids"][1])
-            qs.append((
+        qs.append((
                 "multi-hop",
-                f"Machine {m} failed on {date}. Which other machine used the same part lot, "
-                "and who is the supplier?",
+                (
+                    f"Machine {m} failed on {date}. Which other machine used the same part lot, "
+                    "and who is the supplier?"
+                ),
                 {wo, other, note},
             ))
         if mode not in seen_modes:
